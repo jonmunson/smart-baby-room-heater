@@ -1,0 +1,52 @@
+{
+  "title": "Smart Baby Room Heater",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Configure Smart Baby Room Heater",
+        "description": "Set up entity mappings, schedule, and pricing.",
+        "data": {
+          "heater_switch": "Heater switch",
+          "temperature_sensor": "Room temperature sensor",
+          "motion_sensor": "Motion sensor",
+          "away_mode": "Away mode toggle",
+          "forecast_sensor": "Forecast sensor",
+          "forecast_attribute": "Forecast low attribute",
+          "notify_service": "Notification service",
+          "cheap_rate_start": "Cheap rate start",
+          "cheap_rate_end": "Cheap rate end",
+          "bedtime": "Bedtime",
+          "pre_warm_time": "Pre-warm time",
+          "wake_time": "Wake time",
+          "target_temperature": "Target temperature",
+          "minimum_temperature": "Minimum temperature",
+          "overheat_temperature": "Overheat temperature",
+          "cheap_rate_price": "Cheap rate price (per kWh)",
+          "standard_rate_price": "Standard rate price (per kWh)",
+          "heater_power_kw": "Heater power (kW)"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Adjust Smart Baby Room Heater Settings",
+        "data": {
+          "cheap_rate_start": "Cheap rate start",
+          "cheap_rate_end": "Cheap rate end",
+          "bedtime": "Bedtime",
+          "pre_warm_time": "Pre-warm time",
+          "wake_time": "Wake time",
+          "target_temperature": "Target temperature",
+          "minimum_temperature": "Minimum temperature",
+          "overheat_temperature": "Overheat temperature",
+          "cheap_rate_price": "Cheap rate price (per kWh)",
+          "standard_rate_price": "Standard rate price (per kWh)",
+          "notify_service": "Notification service",
+          "heater_power_kw": "Heater power (kW)"
+        }
+      }
+    }
+  }
+}

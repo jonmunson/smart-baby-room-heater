@@ -1,0 +1,9 @@
+force_on:
+  name: Force On
+  description: Override and turn the heater on immediately.
+force_off:
+  name: Force Off
+  description: Override and turn the heater off until the next cycle.
+reset_tonight:
+  name: Reset Tonight
+  description: Clear tonight's decision and runtime tracking.

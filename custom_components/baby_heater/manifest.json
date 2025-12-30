@@ -1,0 +1,11 @@
+{
+  "domain": "baby_heater",
+  "name": "Smart Baby Room Heater",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/REPLACE_ME/smart-baby-room-heater",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/REPLACE_ME/smart-baby-room-heater/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

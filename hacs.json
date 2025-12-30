@@ -1,0 +1,6 @@
+{
+  "name": "Smart Baby Room Heater",
+  "content_in_root": false,
+  "domains": ["baby_heater"],
+  "render_readme": true
+}
